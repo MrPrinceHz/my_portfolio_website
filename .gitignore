@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build outputs
+.next/
+out/
+build/
+dist/
+
+# Misc & environment files
+.DS_Store
+*.pem
+.env*
+next-env.d.ts
+*.tsbuildinfo
+
+# Internal reference docs (keep out of Git)
+ARCHITECTURE_DIAGRAMS.md
+ENGINEERING_ACHIEVEMENTS.md
+PRINCE_HAZARIKA_PORTFOLIO_WEBSITE_BRIEF.md
+PROJECT_DEEP_DIVE.md
+PROJECT_INVENTORY.md
+TECHNICAL_SKILLS.md
