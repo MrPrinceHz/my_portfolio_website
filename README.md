@@ -76,3 +76,7 @@ Before publishing publicly, confirm:
 2. Your real Email, LinkedIn, GitHub, and Resume PDF in `src/config/siteConfig.ts`.
 3. That employment details in `experienceData` (`src/data/portfolioData.ts`) remain current.
 4. That any benchmark numbers retain their mocked/warm-cache caveat labels unless replaced by verified production measurements.
+
+
+
+
