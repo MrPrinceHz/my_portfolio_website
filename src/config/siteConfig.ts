@@ -33,9 +33,9 @@ export const disclosureConfig: DisclosureConfig = {
 export const contactConfig: ContactConfig = {
   email: "prince.hazarika2003@gmail.com",
   linkedinUrl: "https://www.linkedin.com/in/princehazarika/",
-  githubUrl: null,
+  githubUrl: "https://github.com/MrPrinceHz",
   resumePath:
-    "https://drive.google.com/file/d/1OJqc26l8R6w3GmPQZ0X0QMnuRuBb7fVK/view?usp=sharing",
+    "https://drive.google.com/file/d/1wpoIqsa2kqTZ-4wMnsjI9VvmeekTCdbr/view?usp=sharing",
 };
 
 export const navItems = [
